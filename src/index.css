@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 20 14% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 14% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 14% 10%;
+
+    --primary: 24 95% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 20 14% 15%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 25 20% 95%;
+    --muted-foreground: 20 14% 40%;
+
+    --accent: 33 100% 50%;
+    --accent-foreground: 20 14% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 25 20% 90%;
+    --input: 25 20% 90%;
+    --ring: 24 95% 53%;
+
+    --radius: 0.75rem;
+
+    --gradient-hero: linear-gradient(135deg, hsl(24 95% 53%), hsl(20 90% 45%));
+    --gradient-overlay: linear-gradient(180deg, hsl(20 14% 10% / 0.7), hsl(24 95% 53% / 0.3));
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)), hsl(var(--muted)));
+    --shadow-elegant: 0 10px 40px -10px hsl(24 95% 53% / 0.3);
+    --shadow-card: 0 4px 20px -2px hsl(24 95% 53% / 0.1);
+    --shadow-hover: 0 20px 60px -10px hsl(24 95% 53% / 0.25);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 20 14% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 20 14% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 20 14% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 24 95% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 20 14% 20%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 20 14% 20%;
+    --muted-foreground: 25 10% 60%;
+
+    --accent: 33 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 20 14% 20%;
+    --input: 20 14% 20%;
+    --ring: 24 95% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
